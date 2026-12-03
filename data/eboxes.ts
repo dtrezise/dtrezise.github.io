@@ -3393,6 +3393,59 @@ export const eboxes: EBox[] = [
   "lastChecked": "2026-11-28",
   "nextReviewDate": "2026-12-14"
 },
+{
+  "id": "TK-REC-0074",
+  "slug": "nemer-immigration-judge-discrimination-suit-survives-dismissal",
+  "title": "Court allows fired immigration judge’s discrimination and political-association claims to proceed",
+  "category": "Political opposition & state power",
+  "context": "Nemer v. Bondi, No. 1:25-cv-04170 (D.D.C.); current defendant Todd Blanche",
+  "dateLabel": "December 1, 2026 opinion",
+  "sortDate": "2026-12-01",
+  "status": "Dismissal denied; allegations and remedies unresolved",
+  "publicationState": "Published",
+  "factualSummary": "In a December 1 memorandum opinion, Judge Sparkle L. Sooknanan denied DOJ’s motion to dismiss Tania Nemer’s lawsuit. The former Cleveland immigration judge alleges sex and national-origin discrimination and retaliation for political association. The court held that Article II removal authority does not displace Title VII and First Amendment protections and found her allegations sufficient at the pleading stage. Bloomberg Law independently corroborates that the discrimination suit may proceed.",
+  "whyItMatters": "The case tests whether executive personnel authority can override protections against discrimination and partisan retaliation in immigration adjudication. Continued judicial review is a check on that authority; allowing allegations to proceed does not prove them.",
+  "limitingContext": "DOJ invoked Article II removal power, disputed her allegations and argued she must exhaust an MSPB appeal. The court rejected those dismissal grounds. Nemer was probationary; the opinion expressly leaves broader statutory removal protections unaddressed. Allegations receive favorable inferences at this stage. No final liability finding, reinstatement, subsequent appeal or complete current docket was verified. The First Amendment claim concerns political association, not a separate speech claim. No historical-comparison score is assigned.",
+  "subjects": [
+    "Department of Justice",
+    "Executive Office for Immigration Review",
+    "U.S. District Court for the District of Columbia"
+  ],
+  "tags": [
+    "immigration judges",
+    "political association",
+    "Title VII",
+    "executive removal power"
+  ],
+  "sources": [
+    {
+      "sourceType": "Court record",
+      "title": "December 1 memorandum opinion, Document 28",
+      "publisher": "U.S. District Court for the District of Columbia / Justia reproduction",
+      "url": "https://law.justia.com/cases/federal/district-courts/district-of-columbia/dcdce/1:2025cv04170/287227/28/",
+      "retrievalDate": "2026-12-03",
+      "limitingContext": "Opinion text reviewed for pleading standard, removal-power holding, exhaustion, claims and disposition. Reproduction is not a complete current docket; alleged facts are not trial findings."
+    },
+    {
+      "sourceType": "Reporting",
+      "title": "Court Allows Fired Immigration Judge’s Discrimination Suit",
+      "publisher": "Bloomberg Law",
+      "url": "https://news.bloomberglaw.com/us-law-week/judge-allows-ex-immigration-judge-suit-claiming-bias-in-firing",
+      "retrievalDate": "2026-12-03",
+      "limitingContext": "Public opening excerpt corroborates the ruling; subscriber-only remainder was not reviewed."
+    }
+  ],
+  "assessments": [],
+  "revisions": [
+    {
+      "revision": "1.0",
+      "date": "2026-12-03",
+      "note": "Initial record of denial of dismissal; distinguishes plausible allegations from proven liability and preserves government defenses and unresolved remedies. No score assigned."
+    }
+  ],
+  "lastChecked": "2026-12-03",
+  "nextReviewDate": "2026-12-10"
+},
 ];
 
 export const eboxBySlug = new Map(eboxes.map((ebox) => [ebox.slug, ebox]));
