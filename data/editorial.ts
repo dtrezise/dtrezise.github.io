@@ -1,5 +1,5 @@
 export const archiveWideReviewDate = "2026-07-17";
-export const mostRecentRecordReviewDate = "2026-12-04";
+export const mostRecentRecordReviewDate = "2026-12-05";
 export const reviewCycleDays = 30;
 
 export const editorialStandards = [

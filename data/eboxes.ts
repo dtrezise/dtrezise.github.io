@@ -3450,6 +3450,76 @@ export const eboxes: EBox[] = [
   "lastChecked": "2026-12-03",
   "nextReviewDate": "2026-12-10"
 },
+{
+  "id": "TK-REC-0075",
+  "slug": "court-vacates-refugee-one-year-detention-policy",
+  "title": "Court vacates policy mandating detention of refugees without adjusted status",
+  "category": "Law, courts & due process",
+  "context": "Jean A. v. Mullin, D. Mass. No. 3:26-cv-30031-RGS; 8 U.S.C. 1159",
+  "dateLabel": "December 4, 2026",
+  "sortDate": "2026-12-04",
+  "status": "Partial summary judgment and class certification granted; two memoranda vacated; subsequent appeal or stay unverified",
+  "publicationState": "Published",
+  "factualSummary": "On December 4, Judge Richard Stearns declared unlawful and set aside the December 18, 2025 ICE rescission memorandum and February 18, 2026 DHS refugee-detention memorandum under the Administrative Procedure Act. The accompanying opinion holds that section 1159 does not independently authorize detention based solely on a refugee’s failure to adjust status after one year. The court certified a class, granted plaintiffs summary judgment in part, and denied the government’s cross-motion. AP corroborates the ruling and reports the government’s argument that renewed custody enables vetting and protects public safety; DHS did not immediately comment.",
+  "whyItMatters": "This case tests whether an administrative status-review requirement can become a basis for physical confinement. The ruling documents a judicial limit on executive detention power. It concerns detention authority, distinct from the refugee-status termination response deadline in TK-REC-0048.",
+  "limitingContext": "The court preserves possible detention under other statutory provisions and the obligation to apply for adjustment after one year. It resolved the contrary-to-law claim without reaching the alternative APA grounds. This is not a ruling that refugees can never be detained. Compliance, releases, and any subsequent appeal or stay were not verified. GBH reported no immediate government answer about an appeal. No historical-comparison score is assigned.",
+  "subjects": [
+    "Department of Homeland Security",
+    "Immigration and Customs Enforcement",
+    "U.S. Citizenship and Immigration Services",
+    "refugees"
+  ],
+  "tags": [
+    "refugee detention",
+    "judicial review",
+    "statutory authority",
+    "class action"
+  ],
+  "sources": [
+    {
+      "sourceType": "Court record",
+      "title": "December 4 order of vacatur, Document 103",
+      "publisher": "U.S. District Court for the District of Massachusetts / RECAP copy",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.mad.296756/gov.uscourts.mad.296756.103.0.pdf",
+      "retrievalDate": "2026-12-05",
+      "limitingContext": "Complete one-page order identifies both vacated memoranda. A primary court document hosted by RECAP, not a complete current docket."
+    },
+    {
+      "sourceType": "Court record",
+      "title": "December 4 memorandum and order on summary judgment, Document 102",
+      "publisher": "U.S. District Court for the District of Massachusetts / RECAP copy",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.mad.296756/gov.uscourts.mad.296756.102.0.pdf",
+      "retrievalDate": "2026-12-05",
+      "limitingContext": "Reviewed statutory reasoning, class certification, disposition and footnote 10 limits. Does not establish later compliance or appellate status."
+    },
+    {
+      "sourceType": "Reporting",
+      "title": "Judge strikes down refugee detention policy",
+      "publisher": "Associated Press",
+      "url": "https://apnews.com/article/trump-administration-immigration-refugees-lawsuit-ef21caeae4f250998975844997105c00",
+      "retrievalDate": "2026-12-05",
+      "limitingContext": "Corroborates ruling and supplies government vetting rationale; quoted plaintiffs’ broader motive claims are not adopted as findings."
+    },
+    {
+      "sourceType": "Reporting",
+      "title": "Massachusetts judge strikes down refugee detention policy",
+      "publisher": "GBH",
+      "url": "https://www.wgbh.org/news/local/2026-12-04/mass-judge-strikes-down-trump-administrations-refugee-detention-policy",
+      "retrievalDate": "2026-12-05",
+      "limitingContext": "Independent local corroboration; absence of an immediate appeal response does not establish waiver or absence of an appeal."
+    }
+  ],
+  "assessments": [],
+  "revisions": [
+    {
+      "revision": "1.0",
+      "date": "2026-12-05",
+      "note": "Initial publication after reviewing opinion, separate vacatur order and independent reporting. Preserves government rationale, other detention authorities and unverified later status; no score assigned."
+    }
+  ],
+  "lastChecked": "2026-12-05",
+  "nextReviewDate": "2026-12-12"
+},
 ];
 
 export const eboxBySlug = new Map(eboxes.map((ebox) => [ebox.slug, ebox]));
