@@ -3520,6 +3520,58 @@ export const eboxes: EBox[] = [
   "lastChecked": "2026-12-05",
   "nextReviewDate": "2026-12-12"
 },
+{
+  "id": "TK-REC-0076",
+  "slug": "mendez-lainez-removal-stay-violation-no-contempt",
+  "title": "Court finds removal stay violated but declines contempt",
+  "category": "Law, courts & due process",
+  "context": "Mendez-Lainez v. Thompson / Bondi, W.D. Tex. No. 5:26-cv-00667-JKP",
+  "dateLabel": "December 2, 2026",
+  "sortDate": "2026-12-02",
+  "status": "Show-cause motion denied; status report due December 16; later proceedings unverified",
+  "publicationState": "Published",
+  "factualSummary": "Judge Jason Pulliam found that officials violated a stay by removing Pedro Alexander Mendez-Lainez to Honduras. The government conceded noncompliance but argued that rejection of his immigration appeal made removal final and that officials acted without intent to violate the stay. The court denied the show-cause motion and attorney fees. The Daily Beast reports DHS defended enforcing final removal orders and declined further comment on the pending case.",
+  "whyItMatters": "Judicial review depends on compliance while orders remain operative. This record distinguishes a documented violation from a contempt finding; the court’s refusal to impose sanctions is part of the institutional outcome.",
+  "limitingContext": "The court criticized the explanation but accepted an unintentional violation and mitigating circumstances: it would have lifted the stay on request, finality remained uncontested, and petitioner filed no reply. It allowed a December 16 status report to establish that the case remains live; otherwise it would find mootness. No later dismissal, return, appeal, or stay was verified. Broader violation totals cited in the opinion are not independently adopted. No historical-comparison score is assigned.",
+  "subjects": [
+    "Immigration and Customs Enforcement",
+    "federal courts"
+  ],
+  "tags": [
+    "removal stay",
+    "judicial compliance",
+    "contempt",
+    "habeas corpus"
+  ],
+  "sources": [
+    {
+      "sourceType": "Court record",
+      "title": "December 2 order denying motion and requesting status report, Document 16",
+      "publisher": "U.S. District Court for the Western District of Texas / RECAP copy",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.txwd.1172888214/gov.uscourts.txwd.1172888214.16.0.pdf",
+      "retrievalDate": "2026-12-06",
+      "limitingContext": "All six pages reviewed, including government explanation and disposition. RECAP copy is not a complete current docket."
+    },
+    {
+      "sourceType": "Reporting",
+      "title": "Report on Pulliam order",
+      "publisher": "The Daily Beast",
+      "url": "https://www.thedailybeast.com/trump-judge-condemns-ice-over-unimaginable-failures",
+      "retrievalDate": "2026-12-06",
+      "limitingContext": "Supplies agency response; court document controls findings. Separate California allegations are not adopted."
+    }
+  ],
+  "assessments": [],
+  "revisions": [
+    {
+      "revision": "1.0",
+      "date": "2026-12-06",
+      "note": "Initial publication after full primary-order review; preserves government explanation, denial of sanctions and unresolved later status. No score assigned."
+    }
+  ],
+  "lastChecked": "2026-12-06",
+  "nextReviewDate": "2026-12-16"
+},
 ];
 
 export const eboxBySlug = new Map(eboxes.map((ebox) => [ebox.slug, ebox]));
