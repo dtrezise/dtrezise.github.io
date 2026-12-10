@@ -3572,6 +3572,76 @@ export const eboxes: EBox[] = [
   "lastChecked": "2026-12-06",
   "nextReviewDate": "2026-12-16"
 },
+{
+  "id": "TK-REC-0077",
+  "slug": "osc-cabinet-hatch-act-findings-2025-elections",
+  "title": "OSC finds three Cabinet officials used official authority for electoral advocacy",
+  "category": "Elections & democratic continuity",
+  "context": "Office of Special Counsel / November 24 referral to the President",
+  "dateLabel": "Reports October 28; referral November 24; public release December 9, 2026",
+  "sortDate": "2026-12-09",
+  "status": "OSC findings referred to President; disciplinary action not verified",
+  "publicationState": "Published",
+  "factualSummary": "OSC concluded that Howard Lutnick, Scott Bessent and then-DHS Secretary Kristi Noem violated the Hatch Act through electoral advocacy in their official capacities. Its October 28 reports address remarks opposing 2025 New York mayoral candidate Zohran Mamdani; the Noem report also addresses Virginia attorney general candidate Jay Jones. A November 24 letter transmitted the reports and available responses to the President for appropriate action. Government Executive reports that complainant CREW published them December 9.",
+  "whyItMatters": "Using government office to advocate electoral defeat blurs the boundary between public administration and campaigning. The watchdog referral also documents an accountability mechanism still operating; it does not establish an altered election result.",
+  "limitingContext": "These are OSC findings, not a court judgment or an imposed penalty. Lutnick disputed referral without conceding a violation, describing a brief, unsolicited answer during a trade-policy interview. Government Executive reports that Treasury counsel defended Bessent’s remarks because he did not explicitly endorse an opponent or urge a vote against Mamdani. OSC says Noem did not respond to its inquiries. Her underlying remarks defended immigration enforcement and officer safety; OSC distinguished general ideological criticism from advocacy against named candidates. Personal political expression remains distinct from official-capacity advocacy. No subsequent presidential discipline or review outcome was verified. No historical-comparison score is assigned.",
+  "subjects": [
+    "Office of Special Counsel",
+    "Howard Lutnick",
+    "Scott Bessent",
+    "Kristi Noem"
+  ],
+  "tags": [
+    "Hatch Act",
+    "official authority",
+    "electoral advocacy",
+    "oversight"
+  ],
+  "sources": [
+    {
+      "sourceType": "Official record",
+      "title": "OSC Lutnick report, transmittal and response",
+      "publisher": "U.S. Office of Special Counsel / public copy hosted by CREW",
+      "url": "https://www.citizensforethics.org/wp-content/uploads/2026/12/report-of-prohibited-political-activity-howard-lutnick.pdf",
+      "retrievalDate": "2026-12-10",
+      "limitingContext": "All seven pages reviewed, including counsel’s response. Complainant-hosted agency report; establishes finding and referral, not presidential discipline."
+    },
+    {
+      "sourceType": "Official record",
+      "title": "OSC Bessent report and transmittal",
+      "publisher": "U.S. Office of Special Counsel / public copy hosted by CREW",
+      "url": "https://www.citizensforethics.org/wp-content/uploads/2026/12/report-of-prohibited-political-activity-scott-bessent.pdf",
+      "retrievalDate": "2026-12-10",
+      "limitingContext": "Transmittal and report text reviewed; appended response pages were not text-readable. Defense summarized from Government Executive below."
+    },
+    {
+      "sourceType": "Official record",
+      "title": "OSC Noem report and transmittal",
+      "publisher": "U.S. Office of Special Counsel / public copy hosted by CREW",
+      "url": "https://www.citizensforethics.org/wp-content/uploads/2026/12/report-of-prohibited-political-activity-kristi-noem.pdf",
+      "retrievalDate": "2026-12-10",
+      "limitingContext": "Six-page text reviewed, including findings, nonresponse and distinction between ideological criticism and candidate-directed activity. Not an adjudication of underlying claims about violence."
+    },
+    {
+      "sourceType": "Reporting",
+      "title": "3 Cabinet secretaries violated the Hatch Act, OSC finds",
+      "publisher": "Government Executive",
+      "url": "https://www.govexec.com/oversight/2026/12/3-cabinet-secretaries-violated-hatch-act-osc-finds/417688/",
+      "retrievalDate": "2026-12-10",
+      "limitingContext": "Independent corroboration of public release, official responses and presidential disciplinary role; no immediate White House comment does not establish a final decision."
+    }
+  ],
+  "assessments": [],
+  "revisions": [
+    {
+      "revision": "1.0",
+      "date": "2026-12-10",
+      "note": "Initial publication after primary-report review and independent corroboration. Preserves defenses, agency-finding status and unverified disciplinary outcome; no score assigned."
+    }
+  ],
+  "lastChecked": "2026-12-10",
+  "nextReviewDate": "2026-12-17"
+},
 ];
 
 export const eboxBySlug = new Map(eboxes.map((ebox) => [ebox.slug, ebox]));
