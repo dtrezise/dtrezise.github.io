@@ -3642,6 +3642,60 @@ export const eboxes: EBox[] = [
   "lastChecked": "2026-12-10",
   "nextReviewDate": "2026-12-17"
 },
+{
+  "id": "TK-REC-0078",
+  "slug": "violent-crime-compact-model-penalties-judges",
+  "title": "Order seeks model state penalties for judges deemed excessively lenient",
+  "category": "Law, courts & due process",
+  "context": "National Compact to Defeat Violent Crime / proposed state legislation",
+  "dateLabel": "December 10, 2026",
+  "sortDate": "2026-12-10",
+  "status": "Executive order issued; model legislation directed, state enactment not verified",
+  "publicationState": "Published",
+  "factualSummary": "The December 10 order directs DOJ to prepare model state legislation within 45 days, including civil penalties for judges and state or local elected officials who knowingly show excessive leniency toward repeat offenders or knowingly harbor unauthorized immigrants. It directs lawful priority for participating states in discretionary grants, federal enforcement assistance and training. Reuters corroborates the order and its broader proposals for tougher sentencing and adult prosecution of minors.",
+  "whyItMatters": "Potential personal penalties for judicial decisions raise questions about judicial independence. Federal incentives could influence state choices. These are risks in the proposed mechanism, not findings that a judge has been punished or a state coerced.",
+  "limitingContext": "The administration states a public-safety and anti-gang purpose. The order calls for cooperation with willing states; it does not itself enact state penalties. It preserves applicable law and appropriations limits, constitutional safeguards for detention and juvenile proceedings, and contemplates model state constitutional amendments. No implementing model, participating-state enactment, enforcement action or judicial ruling was verified in this review. No historical-comparison score is assigned.",
+  "subjects": [
+    "Department of Justice",
+    "Donald Trump",
+    "State judges",
+    "State legislatures"
+  ],
+  "tags": [
+    "judicial independence",
+    "model legislation",
+    "federal grants",
+    "violent crime"
+  ],
+  "sources": [
+    {
+      "sourceType": "Official record",
+      "title": "Establishing the National Compact to Defeat Violent Crime",
+      "publisher": "The White House",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/",
+      "retrievalDate": "2026-12-11",
+      "limitingContext": "Full operative text reviewed. Establishes federal directions and legal qualifications, not enacted state law or demonstrated effects."
+    },
+    {
+      "sourceType": "Reporting",
+      "title": "Trump seeks adult prosecution of minors for violent crimes in new executive order",
+      "publisher": "Reuters / StreetInsider",
+      "url": "https://new.streetinsider.com/Reuters/Trump%2Bseeks%2Badult%2Bprosecution%2Bof%2Bminors%2Bfor%2Bviolent%2Bcrimes%2Bin%2Bnew%2Bexecutive%2Border/27461814.html",
+      "retrievalDate": "2026-12-11",
+      "limitingContext": "Independent corroboration of signing, proposed penalties and incentives; does not establish subsequent implementation or a legal judgment."
+    }
+  ],
+  "assessments": [],
+  "revisions": [
+    {
+      "revision": "1.0",
+      "date": "2026-12-11",
+      "note": "Initial publication after primary-order review and Reuters corroboration; distinguishes proposed state penalties from enacted law and preserves public-safety rationale and legal limits. No score assigned."
+    }
+  ],
+  "lastChecked": "2026-12-11",
+  "nextReviewDate": "2026-12-18"
+},
 ];
 
 export const eboxBySlug = new Map(eboxes.map((ebox) => [ebox.slug, ebox]));
