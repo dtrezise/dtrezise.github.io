@@ -3696,6 +3696,67 @@ export const eboxes: EBox[] = [
   "lastChecked": "2026-12-11",
   "nextReviewDate": "2026-12-18"
 },
+{
+  "id": "TK-REC-0079",
+  "slug": "venezuelan-tps-supreme-court-administrative-stay",
+  "title": "Justice Kagan temporarily stays relief in Venezuelan TPS case",
+  "category": "Law, courts & due process",
+  "context": "Mullin v. National TPS Alliance / Supreme Court No. 26A841",
+  "dateLabel": "December 11, 2026",
+  "sortDate": "2026-12-11",
+  "status": "Administrative stay pending further order; response due December 18",
+  "publicationState": "Published",
+  "factualSummary": "Justice Elena Kagan’s December 11 order stays the September 5, 2025 district-court order in case 25-cv-1766 pending further order by her or the Supreme Court. It sets a December 18, 2026, noon EST response deadline. The docket records the government’s December 10 stay application and an opposition to an administrative stay filed December 11. AP reports that the pause prevents restoration of Venezuelan temporary protected status while the Court considers further action, following an appeals-court ruling against the termination.",
+  "whyItMatters": "The dispute concerns executive immigration authority and the practical availability of judicial relief. An interim stay can affect protection from removal before the Court resolves the legal dispute. This procedural action does not itself establish either unlawful executive conduct or approval of the policy’s merits.",
+  "limitingContext": "The government argues that TPS provides temporary, short-term protection, according to AP. The signed order gives no merits reasoning and does not set an expiration date; December 18 is a response deadline, not an automatic restoration date. This record is limited to the administrative stay and current Supreme Court docket. The underlying appellate opinion and full party briefs were not reviewed for this entry, so their detailed arguments and implications for individual eligibility are not independently assessed here. No historical-comparison score is assigned.",
+  "subjects": [
+    "Supreme Court",
+    "Department of Homeland Security",
+    "National TPS Alliance"
+  ],
+  "tags": [
+    "temporary protected status",
+    "Venezuela",
+    "administrative stay",
+    "judicial review"
+  ],
+  "sources": [
+    {
+      "sourceType": "Court record",
+      "title": "December 11 administrative stay, No. 26A841",
+      "publisher": "Supreme Court of the United States",
+      "url": "https://www.supremecourt.gov/orders/courtorders/121126zr1_o75q.pdf",
+      "retrievalDate": "2026-12-12",
+      "limitingContext": "Full one-page order reviewed. Establishes the stay and response deadline, not a merits decision."
+    },
+    {
+      "sourceType": "Court record",
+      "title": "Mullin v. National TPS Alliance, No. 26A841 docket",
+      "publisher": "Supreme Court of the United States",
+      "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26a841.html",
+      "retrievalDate": "2026-12-12",
+      "limitingContext": "Docket entries reviewed through December 11; linked party briefs were not substantively reviewed."
+    },
+    {
+      "sourceType": "Reporting",
+      "title": "Report on temporary halt to restoration of Venezuelan deportation protections",
+      "publisher": "Associated Press",
+      "url": "https://apnews.com/article/supreme-court-immigration-trump-59975399036a21d3ed57fd6d9e2c3ebd",
+      "retrievalDate": "2026-12-12",
+      "limitingContext": "Independent corroboration and government rationale; supplies appellate context, not individualized immigration advice."
+    }
+  ],
+  "assessments": [],
+  "revisions": [
+    {
+      "revision": "1.0",
+      "date": "2026-12-12",
+      "note": "Initial publication after reviewing signed administrative stay, official docket and AP corroboration. Preserves temporary posture, government rationale and limits of underlying-opinion review. No score assigned."
+    }
+  ],
+  "lastChecked": "2026-12-12",
+  "nextReviewDate": "2026-12-18"
+},
 ];
 
 export const eboxBySlug = new Map(eboxes.map((ebox) => [ebox.slug, ebox]));
