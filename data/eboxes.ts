@@ -3759,6 +3759,50 @@ export const eboxes: EBox[] = [
   "lastChecked": "2026-12-12",
   "nextReviewDate": "2026-12-18"
 },
+{
+  "id": "TK-REC-0080",
+  "slug": "court-vacates-fema-election-immigration-grant-conditions",
+  "title": "Court vacates FEMA election, immigration and grant-termination conditions",
+  "category": "Law, courts & due process",
+  "context": "Illinois v. FEMA / D.R.I. No. 1:26-cv-00485-MSM-RLA",
+  "dateLabel": "December 14, 2026",
+  "sortDate": "2026-12-14",
+  "status": "Summary judgment and permanent injunction entered; replacement notices ordered within seven days",
+  "publicationState": "Published",
+  "factualSummary": "On December 14, Judge Mary McElroy granted summary judgment to 25 states and the District of Columbia, holding three sets of DHS/FEMA grant conditions unlawful under the Administrative Procedure Act and the Spending Clause. The conditions concerned election administration, cooperation with immigration enforcement, and discretionary grant termination. The court vacated their imposition and enforcement, barred the challenged or materially similar conditions against the plaintiff jurisdictions subject to specified limits, and ordered replacement funding notices and award letters within seven days. Election terms included plans for hand-marked ballots, audits and citizenship checks; immigration terms included detainer cooperation and access to detainees. The court found inadequate agency reasoning, coercion and ambiguity. Reuters corroborates the ruling and reports DHS’s objection that it obstructs the administration’s agenda.",
+  "whyItMatters": "Conditioning emergency funding on state policy changes can pressure state election administration and immigration choices through executive control of appropriated funds. This ruling documents a judicial limit on that mechanism; it also demonstrates that institutional checks remain active. It does not establish that all federal grant conditions are unlawful.",
+  "limitingContext": "The government defended the conditions as lawful and connected to security and federal-state coordination, challenged jurisdiction, and argued that prior relief made the election claims moot. DHS told Reuters it seeks grant administration consistent with national security priorities and federal law. The court acknowledged a plausible immigration nexus for some border-security grants but still found the challenged terms defective. Immigration injunctive relief excludes North Carolina, Arizona and the State Border Security Reinforcement Fund. The court did not decide statutory authority grant by grant. A separate Nashville election-conditions appeal is described in the opinion; it is not an appeal of this judgment. No subsequent appeal, stay or compliance filing in this case was verified, and the reviewed opinion is not a complete current docket. The seven-day directive does not establish that replacement notices have been sent or funds disbursed. No historical-comparison score is assigned.",
+  "subjects": ["Department of Homeland Security", "Federal Emergency Management Agency", "State governments"],
+  "tags": ["grant conditions", "election administration", "immigration enforcement", "Spending Clause", "judicial review"],
+  "sources": [
+    {
+      "sourceType": "Court record",
+      "title": "December 14 memorandum and order, Document 61",
+      "publisher": "U.S. District Court for the District of Rhode Island / New York Attorney General copy",
+      "url": "https://ag.ny.gov/sites/default/files/decisions/illinois-et-al-v-federal-emergency-management-agency-et-al-memorandum-and-order-2026.pdf",
+      "retrievalDate": "2026-12-16",
+      "limitingContext": "Full 29-page document reviewed, including government arguments, footnotes limiting relief and the operative remedy. Plaintiff-hosted copy of the court record; does not establish later docket activity."
+    },
+    {
+      "sourceType": "Reporting",
+      "title": "US judge blocks Trump administration’s election, immigration conditions on counterterrorism grants",
+      "publisher": "Reuters / Investing.com",
+      "url": "https://www.investing.com/news/politics-news/us-judge-blocks-trump-administrations-election-immigration-conditions-on-counterterrorism-grants-5085739",
+      "retrievalDate": "2026-12-16",
+      "limitingContext": "December 14 reporting corroborates the ruling and supplies DHS’s response. The court opinion controls the remedy and exclusions."
+    }
+  ],
+  "assessments": [],
+  "revisions": [
+    {
+      "revision": "1.0",
+      "date": "2026-12-16",
+      "note": "Initial publication after full opinion review and Reuters corroboration. Preserves government defenses, immigration-relief exclusions, separate-case appeal distinction and unverified subsequent status. No score assigned."
+    }
+  ],
+  "lastChecked": "2026-12-16",
+  "nextReviewDate": "2026-12-21"
+},
 ];
 
 export const eboxBySlug = new Map(eboxes.map((ebox) => [ebox.slug, ebox]));
